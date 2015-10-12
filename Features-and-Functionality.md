@@ -5,7 +5,7 @@
 * Home – Need to decide what goes on this page
 * About – ^^
 * Help - ^^
-* Search Groups – Subject code, Year, Semester, Target Grade, join group button
+* Search Groups – Subject code, Year, Semester, Target Grade, join group button (instead of create group page, if search returns no results create a group from here?)
 * My Groups – Table display of groups person is in?
 * Profile – Change personal information
 * Admin – Table display of pending requests
