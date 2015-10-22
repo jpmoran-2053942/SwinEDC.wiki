@@ -1,0 +1,3 @@
+# Vision Statement # 
+
+Our vision is to create a comprehensive web application capable of allowing Swinburne students of all education levels to easily collaborate and form groups with one another. We aim to help these students in increasing their ease of life by giving them the simplest opportunity to create groups for specific subjects, specific grades at specific times. Swinedc will assist students in creating groups ahead of time without the physical tutorial constraints. 
