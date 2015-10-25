@@ -21,10 +21,13 @@ Stores group member contact details, ensuring students can be contact though the
 
 # Product
 ## What product is it?
+This product can be categorized as an education tool. As the main idea of this product is to allow students to make their own team and join into other teams, the initial product will be web based. It will be compatible with all desktop browsers as well as mobile browsers. 
 
 ## What makes it stand out?
+This will be the first product of its kind to be released to the students at hawthorn campus, thereby the product will have no competition initially. More importantly, we plan on making the product user friendly, simple and make the users experience very enjoyable. In the future the application will be integrated with the current student website (s1.swin.edu.au) and additional functionality will be added to the website. Students will be able to view their timetables, will be able to log in with their university credentials and many more. We will be making an mobile application for the product after completion of the initial website, this would make the product stand out even more as the ease of use would be enhanced. 
 
 ## Is it feasible to develop the product?
+The current development team consists of three members. All the three members have previous experience developing websites specifically developing in php and using mysql databases. The team managed to find a free hosting server to host and test the websites.Communication tools, version control, documentation tools and testing tools are also available to the team. Two team members also have knowledge of android and ios application development. After evaluating the resources available to team development of the product is very feasible.
 
 # Business Goals
 ## How is the project going to benefit the company?
