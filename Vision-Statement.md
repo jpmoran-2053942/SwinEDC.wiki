@@ -5,7 +5,11 @@ Our vision is to create a comprehensive web application capable of allowing Swin
 # Target Group
 ## Which market or market segment does the product address?
 
+SwinEDC is for the use of people of all genders, race and ethnicities, but limited to those of tertiary education levels and ages. 
+
 ## Who are the target customers and users?
+
+More specifically, SwinEDC is for those currently studying or planning to study at Swinburne University of Technology in Hawthorn, Victoria. This could also be extended to Swinburne Online students.
 
 # Needs
 ## What problem does the product solve?
