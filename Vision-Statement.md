@@ -9,7 +9,7 @@ SwinEDC is for the use of people of all genders, race and ethnicities, but limit
 
 ## Who are the target customers and users?
 
-More specifically, SwinEDC is for those currently studying or planning to study at Swinburne University of Technology in Hawthorn, Victoria. This could also be extended to Swinburne Online students.
+More specifically, SwinEDC is for those currently studying or planning to study at Swinburne University of Technology in Hawthorn, Victoria. This could also be extended to Swinburne Online students and those studying on other campuses.
 
 # Needs
 ## What problem does the product solve?
